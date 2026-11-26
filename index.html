@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="AegisQ helps teams discover cryptographic dependencies, review quantum risk, and plan a practical migration." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>AegisQ — Quantum-safe readiness</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" data-navigate="overview" aria-label="AegisQ overview">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3 42 10v14c0 11-8 18-18 21C14 42 6 35 6 24V10L24 3Z"/><path d="M24 13a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 0c5 4 5 16 0 20m-9-10h18"/></svg></span>
+        <span class="brand-copy"><strong>AegisQ</strong><small>CRYPTO READINESS</small></span>
+      </a>
+
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list" id="nav-list">
+        <button class="nav-item is-active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-view="scanner"><span class="nav-icon">⌕</span>Discovery scanner</button>
+        <button class="nav-item" data-view="inventory"><span class="nav-icon">▦</span>Inventory</button>
+        <button class="nav-item" data-view="risk"><span class="nav-icon">◈</span>Risk assessment</button>
+        <button class="nav-item" data-view="simulator"><span class="nav-icon">◷</span>Threat simulator</button>
+        <button class="nav-item" data-view="advisor"><span class="nav-icon">✳</span>PQC advisor</button>
+        <button class="nav-item" data-view="roadmap"><span class="nav-icon">↗</span>Migration roadmap</button>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▤</span>Reports & export</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-card"><span class="privacy-dot"></span><div><strong>Private by design</strong><small>Files stay in this browser</small></div></div>
+        <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Assumptions & limits</button>
+        <div class="sidebar-version">AEGISQ PROTOTYPE <span>·</span> 1.0</div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><span id="breadcrumb-current">Overview</span></div>
+        <div class="topbar-actions">
+          <span class="local-badge"><span class="privacy-dot"></span>Local session</span>
+          <button class="button button-primary button-small" data-action="demo">Load sample</button>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1">
+        <div class="page-heading">
+          <div><div class="eyebrow" id="page-eyebrow">READINESS WORKSPACE</div><h1 id="page-title">Overview</h1><p id="page-description">A clear starting point for understanding your cryptographic exposure.</p></div>
+          <div class="heading-meta" id="heading-meta">No assessment loaded</div>
+        </div>
+        <section id="page-content" aria-live="polite"></section>
+      </main>
+
+      <footer class="site-footer"><span>Designed for discovery, triage, and planning.</span><span>Assessment data remains in this browser session.</span></footer>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
